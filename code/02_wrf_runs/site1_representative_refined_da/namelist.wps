@@ -1,0 +1,39 @@
+&share
+  wrf_core = 'ARW',
+  max_dom = 4,
+  start_date = '2022-12-20_00:00:00','2022-12-20_00:00:00','2022-12-20_00:00:00','2022-12-20_00:00:00',
+  end_date   =  '2022-12-23_00:00:00','2022-12-23_00:00:00','2022-12-23_00:00:00','2022-12-23_00:00:00',
+  interval_seconds = 3600,
+ io_form_geogrid = 2,
+/
+
+&geogrid
+ parent_id         =   1,   1,  2, 3, 4, 
+ parent_grid_ratio =   1,   5,  5, 5, 3,
+ i_parent_start    =   1,  43, 53, 99, 5, 
+ j_parent_start    =   1,  43, 53, 99, 5,  
+ e_we              =  118, 161, 281, 481, 682, 
+ e_sn              =  118, 161, 281, 601, 682,
+ geog_data_res     = 'usgs_lakes+30s','usgs_lakes+30s','3s+usgs_lakes+30s','3s+usgs_lakes+30s','usgs_lakes+30s',
+ dx = 25000,
+ dy = 25000,
+ map_proj = 'lambert',
+ ref_lat   =  37.22866666666667,
+ ref_lon   =   112.7075,
+ truelat1  =  30,
+ truelat2  =  60,
+ stand_lon =  112.7075,
+ geog_data_path = '/public1/home/sc50311/WRF-setups/WPS_GEOG/',
+! opt_geogrid_tbl_path='/public1/home/sc50311/WRF-setups/WPS_GEOG/',
+/
+
+&ungrib
+ out_format = 'WPS',
+ prefix = 'FILE',
+/
+
+&metgrid
+ fg_name = 'FILE', 
+ io_form_metgrid = 2,
+ !constants_name = 'LSM:1989-01-01_12', 'Z:1989-01-01_12'
+/

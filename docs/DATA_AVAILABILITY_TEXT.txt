@@ -1,0 +1,3 @@
+DATA AVAILABILITY
+
+The observational nudging and data assimilation code, representative WRF/WPS configuration files and run scripts, and post-processing and analysis code that support the findings of this study are openly available in GitHub at [GitHub URL]. The code used to incorporate high-resolution SRTM topography into WRF is openly available in GitHub at https://github.com/maguolin1234/Using-High-Resolution-SRTM-Topography-in-WRF. The original LiDAR observational data that support the findings of this study are available from the corresponding author upon reasonable request. Publicly available meteorological and terrain data are available from the sources cited in this article.

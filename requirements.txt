@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scipy
+netCDF4
+openpyxl
+statsmodels
+scikit-learn
+pygam
